@@ -1935,43 +1935,49 @@ body .slide .cgIntro{margin-bottom:7px}
 @media(max-width:700px){body .slide .cgTable{min-width:1690px}body .slide .cgTable .cgLabelCol{width:160px}body .slide .cgTable .cgPeriodCol{width:255px}body .slide .cgTable .cgLabel{padding:4px 6px;font-size:11px}body .slide .cgTask{min-height:32px}}
 body .slide .cgExternalNote{display:block;color:#aab8c5;font-size:10px;font-weight:400;line-height:1.2;margin-top:3px;white-space:normal}
 
-/* Commercial identity: neutral black glass, one clear yellow accent. */
+/* Commercial identity: black glass with restrained yellow light and Kazakhstan turquoise data graphics. */
 body[data-page="commercial"] .slide{--cp-yellow:#f8d84d;--cp-yellow-soft:#ffe994;--cp-surface:#191a1d;--cp-line:#ffffff19;color:#e9eaec}
 body[data-page="commercial"] .slide :is(.commercialHero,.commercialHeroTotal,.commercialSummary,.commercialGantt){background:linear-gradient(145deg,#222326,#141517);border-color:#ffffff20;box-shadow:0 12px 30px #0004}
-body[data-page="commercial"] .slide .commercialHeroTotal{background:radial-gradient(ellipse at 100% 0%,#f8d84d0e,transparent 58%),linear-gradient(145deg,#232427,#18191b)}
-body[data-page="commercial"] .slide :is(.commercialHero h2 em,.commercialKicker,.commercialSummary .commercialKicker,.commercialHeroTotal>strong,.commercialSummary>strong,.commercialMonthTotal strong){color:var(--cp-yellow)}
+body[data-page="commercial"] .slide .commercialHeroTotal{background:radial-gradient(ellipse at 100% 0%,#f8d84d20,transparent 60%),linear-gradient(145deg,#232427,#18191b)}
+body[data-page="commercial"] .slide :is(.commercialHero h2 em,.commercialKicker,.commercialSummary .commercialKicker,.commercialHeroTotal>strong,.commercialSummary>strong,.commercialMonthTotal strong){color:#f0f2f4}
 body[data-page="commercial"] .slide :is(.commercialHero p,.commercialHeroTotal>span,.commercialHeroTotal>small,.commercialSpark span,.commercialSummary p,.cgIntro p,.cgMobileHint){color:#bfc1c6}
 body[data-page="commercial"] .slide .commercialHeroTags span{background:#ffffff07;border-color:#ffffff1a;color:#dddfe3}
-body[data-page="commercial"] .slide .commercialSpark i,body[data-page="commercial"] .slide .commercialSpark>div:last-child i{background:linear-gradient(180deg,#f8d84d,#c6aa36)}
+body[data-page="commercial"] .slide .commercialSpark i,body[data-page="commercial"] .slide .commercialSpark>div:last-child i{background:linear-gradient(180deg,var(--kz-chart-pale,#8ce2e9),var(--kz-chart-mid,#2994a6))}
 body[data-page="commercial"] .slide :is(.cgTable .cgLabel,.cgTable thead th,.cgTable tfoot th,.cgTable tfoot td){background:#202124;color:#e4e5e7}
 body[data-page="commercial"] .slide .cgCell{background:#161719;border-color:#ffffff09}
-body[data-page="commercial"] .slide .cgTask{background:#f8d84d13;border-color:#f8d84d30;border-left-color:#f8d84d;color:#edeef0}
-body[data-page="commercial"] .slide .cgTask>b,body[data-page="commercial"] .slide .cgTotalButton,body[data-page="commercial"] .slide .cgInlineGroup,body[data-page="commercial"] .slide .cgMonthButton[aria-pressed=true]>b{color:var(--cp-yellow)}
-body[data-page="commercial"] .slide :is(.cgTask:hover,.cgTask[aria-pressed=true]){background:#f8d84d25;box-shadow:0 0 0 1px #f8d84d90}
-body[data-page="commercial"] .slide :is(.cgGroupFirst th,.cgGroupFirst td){border-top-color:#f8d84d30}
-body[data-page="commercial"] .slide :is(.cgTable tfoot th,.cgTable tfoot td){border-top-color:#f8d84d}
-body[data-page="commercial"] .slide .cgMonthButton[aria-pressed=true]{border-bottom-color:#f8d84d}
-body[data-page="commercial"] .slide .cgScroll{scrollbar-color:#67685e #1b1c1e}
-body[data-page="commercial"] .slide .cgScroll::-webkit-scrollbar-thumb{background:#67685e;border-color:#1b1c1e}
-body[data-page="commercial"] .slide .cgDialog{background:#1b1c1f;border-color:#f8d84d40;color:#eceef0}
+body[data-page="commercial"] .slide .cgTask{background:#44c8d717;border-color:#44c8d733;border-left-color:var(--kz-teal,#44c8d7);color:#edeef0}
+body[data-page="commercial"] .slide .cgTask>b,body[data-page="commercial"] .slide .cgTotalButton,body[data-page="commercial"] .slide .cgInlineGroup,body[data-page="commercial"] .slide .cgMonthButton[aria-pressed=true]>b{color:#f0f2f4}
+body[data-page="commercial"] .slide :is(.cgTask:hover,.cgTask[aria-pressed=true]){background:#44c8d72c;box-shadow:0 0 0 1px #44c8d790}
+body[data-page="commercial"] .slide :is(.cgGroupFirst th,.cgGroupFirst td){border-top-color:#44c8d72c}
+body[data-page="commercial"] .slide :is(.cgTable tfoot th,.cgTable tfoot td){border-top-color:var(--kz-gold,#f3ca69)}
+body[data-page="commercial"] .slide .cgMonthButton[aria-pressed=true]{border-bottom-color:var(--kz-teal,#44c8d7)}
+body[data-page="commercial"] .slide .cgScroll{scrollbar-color:#46666b #1b1c1e}
+body[data-page="commercial"] .slide .cgScroll::-webkit-scrollbar-thumb{background:#46666b;border-color:#1b1c1e}
+body[data-page="commercial"] .slide .cgDialog{background:#1b1c1f;border-color:#44c8d740;color:#eceef0}
 body[data-page="commercial"] .slide .cgDialogToolbar{background:#242528;color:#dedfe2}
-body[data-page="commercial"] .slide :is(.commercialMonthNum,.commercialRowIcon){background:#242528;border-color:#f8d84d30;color:#f8d84d}
-body[data-page="commercial"] .slide .commercialMonthNum>b{color:#f8d84d!important}
-body[data-page="commercial"] .slide :is(.commercialMonthTotal,.commercialResult){background:#242528;border-color:#f8d84d40;color:#e8e9eb}
-body[data-page="commercial"] .slide .commercialRow strong{color:#f8d84d}
-body[data-page="commercial"] .slide .cgBack{background:#f8d84d10;border-color:#f8d84d40;color:#f8d84d}
+body[data-page="commercial"] .slide :is(.commercialMonthNum,.commercialRowIcon){background:#242528;border-color:#44c8d730;color:#8ce2e9}
+body[data-page="commercial"] .slide .commercialMonthNum>b{color:#8ce2e9!important}
+body[data-page="commercial"] .slide :is(.commercialMonthTotal,.commercialResult){background:#242528;border-color:#44c8d740;color:#e8e9eb}
+body[data-page="commercial"] .slide .commercialRow strong{color:#f0f2f4}
+body[data-page="commercial"] .slide .cgBack{background:#44c8d710;border-color:#44c8d740;color:#8ce2e9}
 body[data-page="commercial"] .slide .cgLabelLine{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
 body[data-page="commercial"] .slide .cgLabelLine>span{min-width:0}
-body[data-page="commercial"] .slide .cgHelp{display:inline-grid;place-items:center;flex:none;width:19px;height:19px;padding:0;border:1px solid #f8d84d55;border-radius:50%;background:#f8d84d0c;color:#f8d84d;font-size:11px;line-height:1;font-weight:650;cursor:pointer}
-body[data-page="commercial"] .slide .cgHelp:hover,body[data-page="commercial"] .slide .cgHelp:focus-visible{background:#f8d84d;color:#17181a;outline:1px solid #f8d84d;outline-offset:2px}
+body[data-page="commercial"] .slide .cgHelp{display:inline-grid;place-items:center;flex:none;width:19px;height:19px;padding:0;border:1px solid #44c8d755;border-radius:50%;background:#44c8d70c;color:#8ce2e9;font-size:11px;line-height:1;font-weight:650;cursor:pointer}
+body[data-page="commercial"] .slide .cgHelp:hover,body[data-page="commercial"] .slide .cgHelp:focus-visible{background:#8ce2e9;color:#17181a;outline:1px solid #8ce2e9;outline-offset:2px}
 .cgHelpContent{padding:clamp(18px,4vw,30px);display:grid;gap:20px}
 .cgHelpTitle h3{margin:7px 0 0;font-size:clamp(21px,3vw,30px);line-height:1.2;color:#f2f3f5}
 .cgHelpSection{border-top:1px solid #ffffff15;padding-top:13px}
-.cgHelpSection h4{margin:0 0 7px;font-size:14px;color:#f8d84d}
+.cgHelpSection h4{margin:0 0 7px;font-size:14px;color:#8ce2e9}
 .cgHelpSection p,.cgHelpNote p{margin:0;font-size:14px;line-height:1.55;color:#d0d2d6}
-.cgHelpNote{display:flex;gap:12px;padding:14px 16px;border:1px solid #f8d84d35;border-radius:10px;background:#f8d84d09}
-.cgHelpNote>span{font-size:23px;color:#f8d84d;line-height:1}
-.cgHelpNote b{display:block;color:#f8d84d;margin-bottom:5px;font-size:13px}
+.cgHelpNote{display:flex;gap:12px;padding:14px 16px;border:1px solid #f3ca6935;border-radius:10px;background:#f3ca6909}
+.cgHelpNote>span{font-size:23px;color:#f3ca69;line-height:1}
+.cgHelpNote b{display:block;color:#f3ca69;margin-bottom:5px;font-size:13px}
+
+body[data-page="commercial"] .slide :is(.commercialHero,.commercialSummary){background:radial-gradient(ellipse at 100% 0%,#f8d84d12,transparent 53%),linear-gradient(145deg,#222326,#141517);border-top-color:#f3ca6940}
+body[data-page="commercial"] .slide :is(.commercialHero h2 em,.commercialKicker,.commercialSummary .commercialKicker){color:#f3ca69}
+body[data-page="commercial"] .slide .cgTask>b{color:#d7f0f2}
+body[data-page="commercial"] .slide .cgInlineGroup,body[data-page="commercial"] .slide .cgMonthButton[aria-pressed=true]>b{color:#8ce2e9}
+body[data-page="commercial"] .slide .cgTotalButton{color:#f0f2f4}
 </style></head>
 <body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.67 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.67</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
