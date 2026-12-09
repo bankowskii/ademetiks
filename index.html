@@ -730,37 +730,86 @@ a.presenceSignal:hover,a.presenceSignal:focus-visible{background:#086f50;box-sha
 @media(max-width:760px){.activityGrid{grid-template-columns:1fr;gap:10px}.activityCard{padding:13px}.activityHead{min-height:65px}.activityPacks .packPhoto{height:68px!important}.activityWordmark{max-width:160px}.activityItem{padding:7px}}
 
 
-/* Search & SEO workspace */
-.seoDashboard{display:grid;gap:15px;min-width:0}
-.seoHero{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:20px;padding:20px;border:1px solid var(--line);border-radius:22px;background:#edf5ef}
-.seoHeroCopy{min-width:0}.seoEyebrow{font-size:10px;font-weight:750;letter-spacing:.1em;color:var(--accent)}
-.seoHeroCopy h2{font-size:clamp(23px,3vw,39px);line-height:1.12;letter-spacing:-.03em;margin:8px 0 10px}.seoHeroCopy p{font-size:14px;color:var(--muted);margin:0 0 13px}
-.seoResult{min-width:0;background:#fff;border:1px solid var(--line);border-radius:15px;padding:13px}.seoResult .promoSearchAd{margin:10px 0 0}.seoResult .promoSearchAd h3{line-height:1.3}
-.seoSection{background:#fff;border:1px solid var(--line);border-radius:20px;padding:17px;min-width:0;box-shadow:0 6px 24px #173f3009}
-.seoSectionHead{display:flex;align-items:center;gap:12px;margin:0 0 13px}.seoSectionHead>span{display:grid;place-items:center;flex:none;width:40px;height:40px;background:#e4f2e9;border-radius:12px;font-size:16px;font-weight:750;color:var(--accent)}
-.seoSectionHead h2{font-size:19px;margin:0 0 3px;line-height:1.2}.seoSectionHead p{color:var(--muted);font-size:12px;margin:0}
-.seoTaskGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.seoTask{min-width:0;border:1px solid #e0e9e3;border-radius:14px;background:#f8faf8;padding:13px;display:flex;flex-direction:column;gap:8px}
-.seoTask header{display:flex;align-items:center;gap:9px;min-width:0}.seoTaskIcon{display:grid;place-items:center;flex:none;width:36px;height:36px;background:#e2efe7;border-radius:10px;color:var(--accent)}
-.seoTask h3{margin:0;font-size:15px;line-height:1.25}.seoTask p{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}.seoTags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}.seoTags span{font-size:10px;line-height:1.4;background:#e7f2eb;padding:4px 7px;border-radius:6px;color:#245e4d;overflow-wrap:anywhere}
-.seoAnalytics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.seoAnalyticsTools{display:grid;gap:10px}.seoMetrics{border:1px solid var(--line);border-radius:14px;padding:13px;background:#f4f8f5;min-width:0}.seoMetrics h3{margin:0 0 10px;font-size:15px}.seoMetricGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.seoMetric{background:#fff;border-radius:9px;border:1px solid #e1ebe4;padding:10px;min-width:0;display:grid;gap:4px;align-content:start}.seoMetric b{font-size:12px;color:var(--accent)}.seoMetric small{font-size:11px;color:var(--muted);line-height:1.4}.seoFine{font-size:11px;color:var(--muted);margin:12px 0 0}.seoDashboard>.promoCall{margin:0}
-@media(min-width:1350px){.seoTaskGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:850px){.seoHero,.seoAnalytics{grid-template-columns:1fr}.seoHero{padding:14px}.seoSection{padding:13px}}
-@media(max-width:560px){.seoTaskGrid{grid-template-columns:1fr}.seoSectionHead h2{font-size:16px}.seoTask{padding:11px}.seoTask p{font-size:12px}.seoHeroCopy h2{font-size:26px}}
-
-
-/* SEO mockups: consistent soft light, alternating composition, no nested scrolling */
-.seoDashboard{gap:20px}
-.seoHero,.seoShowcase{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:clamp(15px,2.5vw,36px);align-items:center;padding:clamp(16px,2vw,28px);border:1px solid #e1e9e3;border-radius:20px;background:radial-gradient(ellipse at 82% 100%,#e0efe5 0,transparent 58%),linear-gradient(125deg,#fafbf9,#f2f6f3)}
-.seoHero{margin:0}.seoShowcase{margin-bottom:16px}.seoShowcaseReverse{grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);background:radial-gradient(ellipse at 12% 100%,#e4f0e9 0,transparent 58%),linear-gradient(125deg,#f3f6f4,#fbfcfa)}
-.seoMockCopy{min-width:0}.seoMockCopy h3{font-size:clamp(20px,2.2vw,32px);line-height:1.15;letter-spacing:-.025em;margin:8px 0 10px}.seoMockCopy p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 13px}.seoMockPoints{display:grid;gap:8px}.seoMockPoints span{display:flex;align-items:center;gap:8px;color:#285d50;font-size:12px}.seoMockPoints svg{flex:none}
-.seoMockup{min-width:0;margin:0}.seoMockupLink{display:none;overflow:hidden;border-radius:12px;border:1px solid #dfe7e2;box-shadow:0 16px 38px #204c3020,0 3px 8px #18352b0b;line-height:0;background:#fff}.seoMockup.is-ready .seoMockupLink{display:block}.seoMockupLink img{width:100%;height:auto;display:block;object-fit:contain;aspect-ratio:16/9}.seoMockup.is-ready .seoMockupFallback{display:none}.seoMockup figcaption{font-size:10px;line-height:1.45;color:var(--muted);margin:9px 0 0}.seoMockupLink:hover{box-shadow:0 18px 40px #204c3027}
-.seoFallbackUI{border:1px solid #dfe7e2;border-radius:12px;background:#fff;box-shadow:0 12px 30px #204c3016;overflow:hidden}.seoFallbackUI header{display:flex;align-items:center;gap:5px;padding:12px;background:#f3f5f4;border-bottom:1px solid #e5e9e6;font-size:11px;color:var(--muted)}.seoFallbackUI header i{width:8px;height:8px;background:#b7c8bf;border-radius:50%}.seoFallbackUI header span{margin-left:7px}.seoFallbackUI>div{padding:10px 15px}.seoFallbackUI section{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid #edf0ed}.seoFallbackUI section:last-child{border:0}.seoFallbackUI b{font-size:13px;color:#315b50}.seoFallbackUI small{color:var(--muted);font-size:11px}
-@media(max-width:850px){.seoHero,.seoShowcase,.seoShowcaseReverse{grid-template-columns:1fr;padding:14px;gap:15px}.seoShowcaseReverse .seoMockCopy{grid-row:1}.seoDashboard{gap:14px}}
-@media(prefers-reduced-motion:reduce){.seoMockupLink{transition:none}}
+/* SEO editorial redesign 2.39 — isolated presentation system */
+.seoDashboard{--seo-ink:#123b32;--seo-green:#087b65;--seo-muted:#506d64;display:grid;gap:26px;min-width:0;color:var(--seo-ink)}
+.seoDashboard *{min-width:0}
+.seoHero,.seoShowcase{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(22px,3vw,44px);align-items:center;padding:clamp(24px,3.8vw,52px);border-radius:28px;overflow:hidden}
+.seoHero{background:radial-gradient(ellipse at 91% 9%,#40b99765,transparent 58%),radial-gradient(ellipse at 60% 110%,#00a48644,transparent 58%),linear-gradient(135deg,#102f2a 0%,#075746 65%,#087e67 100%);color:#fff;box-shadow:0 20px 46px #123e3429,0 4px 12px #163c3410;border:1px solid #ffffff1f}
+.seoHero:before,.seoShowcase:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,#ffffff32 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(110deg,transparent 25%,#000 100%);opacity:.28}
+.seoHeroCopy,.seoMockCopy{position:relative}
+.seoEyebrow{display:inline-flex;align-items:center;gap:7px;font-size:10px;font-weight:780;letter-spacing:.13em;color:#08765f;text-transform:uppercase}
+.seoEyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px #0f9f7920;flex:none}
+.seoHero .seoEyebrow{color:#a7e6cb}
+.seoHeroCopy h2{font-size:clamp(31px,3.9vw,58px);line-height:1.04;letter-spacing:-.055em;font-weight:760;margin:17px 0 18px;max-width:12ch;text-wrap:balance;color:#fff}
+.seoHeroCopy h2 em{font-style:normal;color:#a6e8c9}
+.seoHeroCopy p{font-size:clamp(14px,1.2vw,17px);line-height:1.65;color:#d9ede5;margin:0 0 24px;max-width:42ch}
+.seoTags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.seoTags span{font-size:10.5px;font-weight:590;line-height:1.4;background:#eaf4ef;padding:5px 9px;border-radius:7px;color:#37685a;overflow-wrap:anywhere}
+.seoHero .seoTags span{border:1px solid #c0f7df38;background:#ffffff10;color:#e3f5ec;border-radius:99px;padding:6px 11px}
+.seoJourney{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid #dce8df;border-radius:20px;background:#fff;box-shadow:0 9px 28px #173f3009;overflow:hidden}
+.seoJourneyStep{position:relative;display:flex;align-items:center;gap:13px;padding:19px clamp(13px,2vw,24px)}
+.seoJourneyStep+.seoJourneyStep{border-left:1px solid #e3ebe5}
+.seoJourneyStep+.seoJourneyStep:before{content:"";position:absolute;left:-5px;top:50%;width:9px;height:9px;background:#fff;border-top:1px solid #aac9ba;border-right:1px solid #aac9ba;transform:translateY(-50%) rotate(45deg)}
+.seoJourneyStep strong{display:block;font-size:15px;letter-spacing:-.025em;line-height:1.3}
+.seoJourneyStep small{display:block;font-size:11px;color:var(--seo-muted);margin-top:3px}
+.seoJourneyStep .seoTaskIcon{width:42px;height:42px;border-radius:13px}
+.seoSection{padding:clamp(20px,3vw,38px);border:1px solid #e0e9e3;border-radius:26px;background:linear-gradient(145deg,#fff 40%,#f8fbf8);box-shadow:0 9px 35px #173f3008}
+.seoSectionHead{display:flex;align-items:center;gap:15px;margin:0 0 24px}
+.seoSectionHead>span{display:grid;place-items:center;flex:none;width:50px;height:50px;background:linear-gradient(145deg,#e1f3e9,#c4e6d6);border:1px solid #cce5d8;border-radius:15px;font-size:21px;font-weight:760;letter-spacing:-.045em;color:#08715c;box-shadow:0 5px 14px #205e4610}
+.seoSectionHead h2{font-size:clamp(22px,2.4vw,35px);margin:0 0 4px;line-height:1.13;letter-spacing:-.04em;color:var(--seo-ink)}
+.seoSectionHead p{color:var(--seo-muted);font-size:13px;line-height:1.5;margin:0}
+.seoTaskGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.seoTask{position:relative;display:flex;flex-direction:column;gap:11px;padding:clamp(17px,2vw,25px);border:1px solid #e0eae4;border-radius:18px;background:linear-gradient(155deg,#fff 20%,#f3f8f5);box-shadow:0 4px 14px #164a3310;transition:border-color .2s,box-shadow .2s}
+.seoTask:hover{border-color:#b3d6c6;box-shadow:0 8px 20px #164a3310}
+.seoTask header{display:flex;align-items:center;gap:11px}
+.seoTaskIcon{display:grid;place-items:center;flex:none;width:38px;height:38px;background:linear-gradient(145deg,#edf9f2,#cce8da);border:1px solid #d1e8dc;border-radius:12px;color:#08765f}
+.seoTaskIcon svg{display:block}
+.seoTask h3{margin:0;font-size:clamp(15px,1.3vw,19px);font-weight:730;line-height:1.25;letter-spacing:-.025em}
+.seoTask p{margin:0;color:var(--seo-muted);font-size:13px;line-height:1.65}
+.seoShowcase{margin-bottom:20px;padding:clamp(22px,3vw,36px);background:radial-gradient(ellipse at 90% 25%,#c6ead7,transparent 72%),linear-gradient(140deg,#f1f8f3,#dcefe4);border:1px solid #d4e8db}
+.seoShowcaseReverse{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);background:radial-gradient(ellipse at 10% 70%,#d1e9d8,transparent 66%),linear-gradient(125deg,#e6f4e9,#f4f8f1)}
+.seoMockCopy h3{font-size:clamp(25px,2.8vw,40px);line-height:1.09;letter-spacing:-.045em;margin:12px 0 13px;text-wrap:balance}
+.seoMockCopy p{font-size:14px;line-height:1.65;color:#46695d;margin:0 0 18px}
+.seoMockPoints{display:grid;gap:10px}
+.seoMockPoints span{display:flex;align-items:center;gap:9px;color:#235e4c;font-size:13px;font-weight:600;line-height:1.35}
+.seoMockPoints svg{flex:none}
+.seoMockup{position:relative;margin:0;min-width:0}
+.seoMockupLink{display:none;position:relative;overflow:hidden;border-radius:13px;border:1px solid #fff9;box-shadow:0 24px 48px #123e3430,0 4px 12px #143b3015;line-height:0;background:#fff;transition:box-shadow .25s,transform .25s}
+.seoHero .seoMockupLink{box-shadow:0 28px 65px #001c185c,0 0 0 7px #ffffff12}
+.seoMockup.is-ready .seoMockupLink{display:block}
+.seoMockupLink img{width:100%;height:auto;display:block;object-fit:contain;aspect-ratio:16/9}
+.seoMockup.is-ready .seoMockupFallback{display:none}
+.seoMockup figcaption{font-size:10px;line-height:1.5;color:#4f7265;margin:12px 0 0}
+.seoHero .seoMockup figcaption{color:#d5eee4}
+.seoMockupLink:hover{transform:translateY(-2px);box-shadow:0 28px 60px #123e3440}
+.seoMockupLink:focus-visible{outline:3px solid #53ae94;outline-offset:4px}
+.seoFallbackUI{border:1px solid #dfe7e2;border-radius:13px;background:#fff;color:#123b32;box-shadow:0 18px 36px #204c3026;overflow:hidden}
+.seoFallbackUI header{display:flex;align-items:center;gap:5px;padding:12px;background:#f3f5f4;border-bottom:1px solid #e5e9e6;font-size:11px;color:#506d64}
+.seoFallbackUI header i{width:8px;height:8px;background:#b7c8bf;border-radius:50%}
+.seoFallbackUI header span{margin-left:7px}
+.seoFallbackUI>div{padding:10px 15px}
+.seoFallbackUI section{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid #edf0ed}
+.seoFallbackUI section:last-child{border:0}.seoFallbackUI b{font-size:13px;color:#315b50}.seoFallbackUI small{color:#506d64;font-size:11px}
+.seoAnalytics{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px;align-items:stretch}
+.seoAnalyticsTools{display:grid;gap:12px}
+.seoMetrics{border:1px solid #cae5d7;border-radius:20px;padding:clamp(17px,2vw,25px);background:radial-gradient(ellipse at 90% 0%,#c9e8d8,transparent 60%),linear-gradient(135deg,#e4f2e9,#f4f9f5);display:flex;flex-direction:column}
+.seoMetrics h3{font-size:20px;letter-spacing:-.035em;margin:0 0 15px}
+.seoMetricGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;flex:1}
+.seoMetric{background:#ffffffd9;border-radius:12px;border:1px solid #ffffff;padding:13px;display:grid;gap:5px;align-content:center;box-shadow:0 3px 10px #204c300a}
+.seoMetric b{font-size:13px;line-height:1.3;color:#08765f}
+.seoMetric small{font-size:11px;color:var(--seo-muted);line-height:1.5}
+.seoFine{font-size:11px;color:var(--seo-muted);margin:18px 0 0;line-height:1.6}
+.seoDashboard>.seoOutcome{margin:0;display:grid;gap:10px;padding:clamp(24px,3.6vw,42px);border-radius:24px;color:#fff;background:radial-gradient(ellipse at 95% 0%,#53b99560,transparent 70%),linear-gradient(130deg,#103c32,#086952);box-shadow:0 12px 30px #173f301c}
+.seoOutcome .seoEyebrow{color:#a4e7ca}.seoOutcome b{font-size:clamp(24px,3vw,40px);line-height:1.12;letter-spacing:-.045em;max-width:27ch}
+.seoOutcome p{color:#e0f1e9;max-width:74ch;margin:0;font-size:14px;line-height:1.6}
+@media(min-width:1450px){.seoSection:nth-of-type(2) .seoTaskGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1050px){.seoHero,.seoShowcase,.seoShowcaseReverse{grid-template-columns:minmax(0,1fr)}.seoShowcaseReverse .seoMockCopy{grid-row:1}.seoHeroCopy h2{max-width:18ch}.seoHeroCopy p{max-width:65ch}.seoMockup{max-width:800px;width:100%;margin-inline:auto}.seoAnalytics{grid-template-columns:1fr}}
+@media(max-width:650px){.seoDashboard{gap:17px}.seoHero,.seoShowcase{padding:20px;border-radius:21px;gap:20px}.seoHeroCopy h2{font-size:36px;margin:12px 0}.seoHeroCopy p{font-size:14px;margin-bottom:16px}.seoSection{padding:17px;border-radius:21px}.seoSectionHead{gap:11px;margin-bottom:17px;align-items:flex-start}.seoSectionHead>span{width:40px;height:40px;font-size:17px;border-radius:12px}.seoSectionHead h2{font-size:23px}.seoSectionHead p{font-size:12px}.seoTaskGrid{grid-template-columns:1fr;gap:9px}.seoTask{padding:16px;gap:8px}.seoJourney{grid-template-columns:1fr;border-radius:18px}.seoJourneyStep{padding:13px 17px}.seoJourneyStep+.seoJourneyStep{border-left:0;border-top:1px solid #e3ebe5}.seoJourneyStep+.seoJourneyStep:before{display:none}.seoMockCopy h3{font-size:27px}.seoMockCopy p{font-size:13px}.seoMockup figcaption{font-size:10px}.seoMetrics{padding:15px}.seoMetric{padding:11px}.seoOutcome{border-radius:20px}}
+@media(max-width:350px){.seoMetricGrid{grid-template-columns:1fr}.seoHeroCopy h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.seoMockupLink,.seoTask{transition:none}.seoMockupLink:hover{transform:none}}
 
 </style></head>
-<body><div class="app"><aside class="sidebar" id="sidebar"><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.38 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.38</span><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
+<body><div class="app"><aside class="sidebar" id="sidebar"><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.39 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.39</span><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
 <script>
 const ademetiksLogoSvg="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 60\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"АДЕМЕТИКС\"><g class=\"natureViewEmblem\" transform=\"translate(4 2) scale(.43)\"><rect x=\"6\" y=\"8\" width=\"90\" height=\"93\" rx=\"4\" fill=\"#fffdf3\"/><path fill=\"#f8c400\" d=\"M6 10 Q6 8 9 8 H43 C54 10 63 24 66 36 C60 26 49 14 37 11 C29 10 22 13 22 20 C22 31 39 40 53 45 C63 49 71 52 77 56 Q79 56 79 53 C79 35 76 20 71 8 H93 Q96 8 96 11 V98 Q96 101 93 101 H59 C45 95 35 80 33 71 C39 84 54 97 66 98 C75 99 80 93 79 87 C77 75 62 68 44 62 C35 58 29 55 24 52 Q22 51 22 54 C22 75 25 89 30 101 H9 Q6 101 6 98Z\"/><rect x=\"6\" y=\"106\" width=\"90\" height=\"17\" rx=\"3\" fill=\"#f8c400\"/><text x=\"51\" y=\"118.4\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" textLength=\"81\" lengthAdjust=\"spacingAndGlyphs\">nature’s view</text></g><text x=\"55\" y=\"39\" fill=\"#196e60\" font-family=\"Georgia,Times New Roman,serif\" font-size=\"30\" textLength=\"207\" lengthAdjust=\"spacingAndGlyphs\">АДЕМЕТИКС</text></svg>";
@@ -1212,7 +1261,8 @@ const pSearchSources=pSources+'<p><b>Методология SEO и аналит�
 const seoMockup=(file,alt,caption,fallback)=>'<figure class="seoMockup"><a class="seoMockupLink" href="./assets/promotion/'+file+'.png" target="_blank" rel="noopener" aria-label="Открыть макет в полном размере"><img src="./assets/promotion/'+file+'.png" alt="'+alt+'" width="1600" height="900" decoding="async" onload="this.closest(\'.seoMockup\').classList.add(\'is-ready\')" onerror="this.closest(\'.seoMockup\').classList.add(\'is-missing\')"></a><div class="seoMockupFallback">'+fallback+'</div><figcaption>'+caption+'</figcaption></figure>';
 const seoMockCopy=(eyebrow,title,desc,points)=>'<div class="seoMockCopy"><span class="seoEyebrow">'+eyebrow+'</span><h3>'+title+'</h3><p>'+desc+'</p><div class="seoMockPoints">'+points.map(x=>'<span>'+pIcon(x[0],17)+x[1]+'</span>').join("")+'</div></div>';
 const seoMockFallback=(title,lines)=>'<div class="seoFallbackUI"><header><i></i><i></i><i></i><span>'+title+'</span></header><div>'+lines.map(x=>'<section><b>'+x[0]+'</b><small>'+x[1]+'</small></section>').join("")+'</div></div>';
-const pSearch='<div class="seoDashboard"><div class="seoHero"><div class="seoHeroCopy"><span class="seoEyebrow">01 · ПОИСК И SEO</span><h2>Быть там, где ищут ответы</h2><p>Формируем органическую видимость Адеметикса в Казахстане: от брендового поиска до знакомства с составом, экспертного контента и выбора места покупки.</p><div class="seoTags"><span>Google</span><span>Яндекс</span><span>RU / KZ</span><span>Органическая выдача</span></div></div>'+seoMockup("seo-search","Концепция поисковой выдачи Google по запросу адеметионин","Целевой сценарий поисковой выдачи. Позиция, домен и результаты условные.",seoMockFallback("Google · адеметионин",[["Адеметикс — адеметионин 400 мг + B9 + B12","Целевой первый органический результат"],["I-teka.kz","Аптечный каталог"],["103.kz","Информация и аптечные предложения"],["Europharma.kz","Каталог продукции"]]))+'</div>'+
+const pSearch='<div class="seoDashboard"><div class="seoHero"><div class="seoHeroCopy"><span class="seoEyebrow">ОРГАНИЧЕСКОЕ ПРОДВИЖЕНИЕ · KZ</span><h2>Быть там, где <em>ищут ответы</em></h2><p>Формируем органическую видимость Адеметикса в Казахстане: от брендового поиска до знакомства с составом, экспертного контента и выбора места покупки.</p><div class="seoTags"><span>Google</span><span>Яндекс</span><span>RU / KZ</span><span>Органическая выдача</span></div></div>'+seoMockup("seo-search","Концепция поисковой выдачи Google по запросу адеметионин","Целевой сценарий поисковой выдачи. Позиция, домен и результаты условные.",seoMockFallback("Google · адеметионин",[["Адеметикс — адеметионин 400 мг + B9 + B12","Целевой первый органический результат"],["I-teka.kz","Аптечный каталог"],["103.kz","Информация и аптечные предложения"],["Europharma.kz","Каталог продукции"]]))+'</div>'+
+'<div class="seoJourney" aria-label="Путь пользователя из поиска"><div class="seoJourneyStep"><span class="seoTaskIcon">'+pIcon("search",21)+'</span><div><strong>Найти продукт</strong><small>Поисковый спрос</small></div></div><div class="seoJourneyStep"><span class="seoTaskIcon">'+pIcon("doc",21)+'</span><div><strong>Сформировать доверие</strong><small>Экспертный контент</small></div></div><div class="seoJourneyStep"><span class="seoTaskIcon">'+pIcon("shop",21)+'</span><div><strong>Перейти к покупке</strong><small>Измеримые действия</small></div></div></div>'+
 '<section class="seoSection"><div class="seoSectionHead"><span>01</span><div><h2>Поисковый спрос и техническое SEO</h2><p>Создаём структуру сайта под реальные намерения пользователей.</p></div></div><div class="seoTaskGrid">'+
 seoTask("search","Брендовые запросы","Занимаем релевантную выдачу по названию продукта, его составу, инструкции и местам покупки.",["Адеметикс","Ademetiks","Адеметикс где купить","Адеметикс состав"])+
 seoTask("search","Категорийные запросы","Собираем семантику по компонентам, общим информационным и коммерческим запросам. Разделяем намерения и языки.",["Адеметионин","Ademetionine","SAM-e","Адеметионин 400 мг","B9 + B12"])+
@@ -1238,7 +1288,7 @@ seoMetric("Конверсия","Переходы к покупке · заказ
 seoMetric("Экономика","Выручка · стоимость привлечения при наличии затрат")+
 seoMetric("Динамика","Неделя / месяц · RU / KZ")+
 '</div></div></div><p class="seoFine">Отчётность строится на фактических данных после настройки инструментов. Переход к продавцу не приравнивается к продаже. Платная поисковая реклама рассматривается в разделе «Интернет-реклама».</p></section>'+
-'<div class="promoCall"><b>Результат — управляемое информационное поле продукта</b><span>Поисковый спрос приводит на полезный контент. Экспертность и обратная связь укрепляют доверие. Аналитика показывает, какие материалы и каналы помогают пользователям принять решение.</span></div></div>';
+'<div class="seoOutcome"><span class="seoEyebrow">РЕЗУЛЬТАТ СТРАТЕГИИ</span><b>Управляемое информационное поле продукта</b><p>Поисковый спрос приводит на полезный контент. Экспертность и обратная связь укрепляют доверие. Аналитика показывает, какие материалы и каналы помогают пользователям принять решение.</p></div></div>';
 const pNewSlides=[
 mk("promotion-compare","promotion","Активность конкурентов","Наблюдаемые форматы продвижения · Казахстан",promoAuditBody+note(""),pSources),
 mk("promotion-search","promotion","Поиск и SEO","Поисковый спрос · экспертный контент · интернет-аналитика",pSearch+note(""),pSearchSources),
