@@ -653,6 +653,45 @@ a.presenceSignal:hover,a.presenceSignal:focus-visible{background:#086f50;box-sha
 .device-tablet .devicePack .packPhoto,.device-phone .devicePack .packPhoto{width:85%!important}
 .device-phone .deviceBottom{padding-bottom:7%}
 @media(max-width:850px){.ecosystem:has(.deviceShowcase){grid-template-columns:1fr}.deviceShowcase{max-width:620px}.ecoCenter:has(.deviceShowcase){padding:14px}.device-laptop .deviceFrame{border-radius:6px 6px 2px 2px}}
+
+/* Non-overlapping responsive device layout */
+.ecoCenter:has(.deviceShowcase) .ecoBrandHeader .ademetiksLogo{--brand-wordmark-ink:#165849;color:#165849}
+.ecoCenter:has(.deviceShowcase) .ecoBrandHeader .ademetiksLogo svg text.ademetiksWordmarkInk{fill:#165849!important}
+.deviceShowcase{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,.92fr) minmax(0,.46fr);align-items:end;gap:2.9%;aspect-ratio:auto;min-height:0;padding:16px 3% 12px;box-sizing:border-box;overflow:visible}
+.deviceShowcase .device{position:relative;inset:auto;width:100%;min-width:0;z-index:auto;align-self:end}
+.deviceShowcase .device-laptop .deviceBase{margin:0 -3%;height:clamp(4px,.9cqw,8px)}
+.deviceShowcase .deviceScreen{display:grid;grid-template-rows:14% 64% 10% 12%;width:100%;min-width:0;box-sizing:border-box}
+.deviceShowcase .deviceNav,.deviceShowcase .deviceHero,.deviceShowcase .deviceSections,.deviceShowcase .deviceBottom{height:auto;min-height:0;min-width:0;box-sizing:border-box;margin:0}
+.deviceShowcase .deviceHero{padding:3% 5%;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);grid-template-rows:minmax(0,1fr);align-items:center;gap:2%}
+.deviceShowcase .deviceCopy{gap:1.15cqw;min-height:0;min-width:0;justify-content:center}
+.deviceShowcase .deviceCopy strong{font-size:6.5cqw;line-height:1.05;margin:0;white-space:normal}
+.deviceShowcase .deviceEyebrow{font-size:1.9cqw;line-height:1.2}
+.deviceShowcase .deviceCopy small{font-size:3cqw;line-height:1.2;margin:0}
+.deviceShowcase .deviceCTA{font-size:2.75cqw;padding:1.4cqw 2.4cqw;line-height:1.2;margin:0}
+.deviceShowcase .devicePack{width:100%;height:100%;min-height:0;overflow:hidden}
+.deviceShowcase .devicePack .packPhoto{height:100%!important;width:100%!important;max-height:100%;aspect-ratio:auto!important;display:grid;place-items:center}
+.deviceShowcase .devicePack .packPhoto img{display:block;width:100%!important;height:100%!important;object-fit:contain!important}
+.deviceShowcase .deviceSections{padding:0 4%;align-items:center;overflow:hidden}
+.deviceShowcase .deviceSections span{font-size:2.25cqw;line-height:1.1}
+.deviceShowcase .deviceSections i{font-size:1.9cqw}
+.deviceShowcase .deviceBottom{padding:1% 5%;justify-content:center;gap:.45cqw;overflow:hidden}
+.deviceShowcase .deviceBottom b{font-size:2.8cqw;line-height:1.15;margin:0}
+.deviceShowcase .deviceBottom span{font-size:2.15cqw;line-height:1.15;margin:0}
+.deviceShowcase .device-tablet .deviceScreen{grid-template-rows:11% 67% 10% 12%}
+.deviceShowcase .device-phone .deviceScreen{grid-template-rows:13% 65% 9% 13%}
+.deviceShowcase .device-tablet .deviceHero,.deviceShowcase .device-phone .deviceHero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);padding:4% 6%;gap:2%;align-items:stretch}
+.deviceShowcase .device-tablet .deviceCopy,.deviceShowcase .device-phone .deviceCopy{gap:1.6cqw}
+.deviceShowcase .device-tablet .deviceCopy strong,.deviceShowcase .device-phone .deviceCopy strong{font-size:9.1cqw;line-height:1.05}
+.deviceShowcase .device-tablet .deviceEyebrow,.deviceShowcase .device-phone .deviceEyebrow{font-size:2.8cqw}
+.deviceShowcase .device-tablet .deviceCopy small,.deviceShowcase .device-phone .deviceCopy small{font-size:4.2cqw}
+.deviceShowcase .device-tablet .deviceCTA,.deviceShowcase .device-phone .deviceCTA{font-size:3.85cqw;padding:2cqw 4cqw}
+.deviceShowcase .device-tablet .devicePack .packPhoto,.deviceShowcase .device-phone .devicePack .packPhoto{width:100%!important;height:100%!important}
+.deviceShowcase .device-tablet .deviceSections span,.deviceShowcase .device-phone .deviceSections span{font-size:3.35cqw}
+.deviceShowcase .device-tablet .deviceBottom b,.deviceShowcase .device-phone .deviceBottom b{font-size:4.15cqw}
+.deviceShowcase .device-tablet .deviceBottom span,.deviceShowcase .device-phone .deviceBottom span{font-size:3.1cqw}
+.deviceShowcase .device-phone .deviceBottom{padding-bottom:5%}
+@media(max-width:850px){.deviceShowcase{gap:3%;padding:10px 3% 8px;max-width:620px}}
+@media(max-width:480px){.deviceShowcase{grid-template-columns:minmax(0,1fr) minmax(0,.52fr);gap:14px 8%;align-items:end;padding:8px 4% 12px}.deviceShowcase .device-laptop{grid-column:1/-1;width:90%;justify-self:center}.deviceShowcase .device-tablet{width:72%;justify-self:end}.deviceShowcase .device-phone{width:70%;justify-self:start}}
 </style></head>
 <body><div class="app"><aside class="sidebar" id="sidebar"><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.38 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.38</span><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
