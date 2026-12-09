@@ -1595,6 +1595,44 @@ body .slide .kzMap{filter:drop-shadow(0 0 12px #8cb4e940)}body .slide .kzMap .ma
 body .dot:not(.active){background:#56667d}body .dot.active{background:var(--section-accent)}button:focus-visible,a:focus-visible{outline:2px solid #c0d8ff;outline-offset:3px}
 @media(max-width:720px){body .ambientField .kzBackdrop{opacity:calc(var(--kz-opacity,.23)*.9)}}
 
+
+/* Dark theme finishing: foreground and background pairs for accent-rich content. */
+body .slide .tile.dark,body .slide .hub,body .slide .promoFlowHub{background:linear-gradient(135deg,var(--section-deep),color-mix(in srgb,var(--section-accent) 24%,#172132));color:#f2f5fc}
+body .slide :is(.marketHero,.categoryHero,.placeHero,.compMain,.formulaHero,.sitehero,.formulaPremium,.ecDynamics,.polishedDuel .responseMasthead,.promoCall,.promoFlowHub,.promoBanner,.promoRetailAd){background:radial-gradient(ellipse at 95% 0%,color-mix(in srgb,var(--section-accent) 28%,transparent),transparent 65%),linear-gradient(130deg,var(--section-deep),#1b2435);color:#f4f6fb}
+body .slide .categoryTabs button.active .categoryTabIcon{background:var(--section-accent);color:#162133}
+body .slide .journeyStep.active .journeyIcon{background:linear-gradient(145deg,var(--section-tint),var(--section-deep));color:var(--section-accent);border-color:var(--section-accent)}
+body .slide .seoOfferVisual,body .slide .seoOfferReverse .seoOfferVisual{background:radial-gradient(ellipse at 95% 0%,color-mix(in srgb,var(--svc) 30%,transparent),transparent 68%),linear-gradient(145deg,#24243a,#182132)}
+body .slide .seoOfferVisual figcaption{color:#d2d7e5}
+body .slide .seoRepArt{background:linear-gradient(145deg,#30273c,#202638);color:#eef0f7;border-color:#ffffff20}
+body .slide .seoGraphicHero>span,body .slide .seoCommercialHero .seoTags span{color:#d8d1ef;background:#ffffff0b;border-color:#ffffff1a}
+body .slide .seoMeasureGrid>div{background:linear-gradient(145deg,#ffffff12,#ffffff06);color:#f3eefb;border-color:#ffffff22!important}
+body .slide .strategicOfferNext .arrow.primary{background:#465b7b;color:#fff;border:1px solid #7189ab}
+body .slide .strategicDot{background:var(--q-color);color:#fff;font-weight:800;text-shadow:0 1px 2px #0005}
+body .slide .strategicDetail .strategicScores i{background:linear-gradient(90deg,var(--q-color) var(--score),#ffffff16 var(--score))}
+body .slide .strategicLegend small,body .slide .strategicMeta span,body .slide .commercialResult span{color:#c3cede}
+body .slide .commercialHeroTotal>strong,body .slide .commercialSummary>strong{color:#fff2da}
+body .slide .commercialRowIcon,body .slide .commercialMonthNum{background:linear-gradient(145deg,#3b342c,#292830);color:#e8c99b;border-color:#675744}
+body .slide .commercialHeroTags span{background:#ffffff09;color:#e2d6c3;border-color:#ffffff1f}
+body .slide .commercialResult{background:#ffffff07;border-left-color:#ac936b}
+body .slide .commercialTerms a{color:#f0d09f}
+body .slide .presenceTooltip{background:#243349;color:#eff4fc;border-color:#4b607b}body .slide .presenceTooltip>span{color:#c4d2e6}
+body .slide .presenceHeaderLabel b,body .slide .presenceNameLine>b{color:#edf3fa}
+body .slide .presenceHeaderLabel span,body .slide .presenceChannelName>small{color:#bdcbe0}
+body .slide .ecoCenter:has(.deviceShowcase){background:radial-gradient(ellipse at 48% 58%,#34465b,#202e40 58%,#192434);color:#eff5fc;border-color:#52617a}
+body .slide .ecoCenter:has(.deviceShowcase) .ecoCaption,body .slide .ecoCenter:has(.deviceShowcase) .ecoBrandHeader .eyebrow{color:#c8d8ec}
+body .slide .deviceShowcase .devicePack .packPhoto{background:transparent!important}
+body .slide .promoKeyVisual{--ink:#202c3f;--muted:#526478;color:#202c3f}
+body .slide .promoKeyVisual .promoKVCopy h2{color:#202c3f}
+body .slide .promoKeyVisual .promoKVCopy>span{color:#526478}
+body .slide .promoKeyVisual .promoDose>div{color:#202c3f}
+body .slide .promoStoryCopy span,body .slide .promoButton{color:#202c3f}
+body .slide .seoCommercialWindow .seoSearchPill>svg{color:#594a8f}
+body .slide .seoCommercialWindow .seoSearchBrand .seoSearchDot{color:white}
+body .slide .tablewrap td a{color:#b4d2ff}
+body .slide .matrixChemicalToken{color:#e0eafa}
+body .slide .summaryPositionLegend{color:#c5e8d7;background:#243c35;border-color:#466958}
+body .slide .priceDashRow:hover{background:linear-gradient(125deg,#393027,#25232a)}body .slide .priceDashRow.isOwn:hover{background:linear-gradient(125deg,#2c493e,#213338)}
+
 </style></head>
 <body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.60 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.60</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
