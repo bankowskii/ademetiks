@@ -1757,8 +1757,76 @@ body .navfoot .bar.accent{background:linear-gradient(90deg,#31a6b8,#85e0e9 85%,#
 body .slide .kzFlag{box-shadow:0 0 0 1px #ffffff18}
 @media(max-width:720px){body .slide>h1{font-size:clamp(25px,6.6vw,36px);line-height:1.14;margin-bottom:10px}body .slide>h1:after{margin-top:14px;width:43px}body .slide>.eyebrow{margin-bottom:10px;letter-spacing:.09em}}
 
+
+/* v2.64 — shared Kazakhstan data visualization palette */
+:root{--kz-chart-teal:#44c8d7;--kz-chart-pale:#8ce2e9;--kz-chart-mid:#2994a6;--kz-chart-quiet:#507f91;--kz-chart-gold:#f3ca69;--kz-chart-gold-pale:#ffe1a0;--kz-chart-track:#2b394b;--kz-chart-negative:#d28b85;--kz-bar:linear-gradient(90deg,#268d9f,#66d7e1);--kz-bar-quiet:linear-gradient(90deg,#3b6577,#83b8c2);--kz-bar-gold:linear-gradient(90deg,#b38a42,#f3ca69);--kz-bar-own:linear-gradient(90deg,#2995a7,#8ce2e9)}
+/* Price scales: turquoise ranges, golden own-product marker, neutral track. */
+body .slide :is(.priceDashTrack,.priceTrack,.rangeTrack,.track,.leaderBarTrack,.divergeTrack,.summaryRangeTrack){background:var(--kz-chart-track);box-shadow:none}
+body .slide .priceDashGridline{background:#b4cfdf1c}
+body .slide .priceDashBase{background:var(--kz-bar-quiet)}
+body .slide .priceDashBand{background:var(--kz-bar)}
+body .slide .priceDashPoint{background:#a1cbd2;border-color:#1d3443;box-shadow:0 0 0 1px #8ce2e955}
+body .slide .priceDashRow.isOwn .priceDashBase{background:#2e8696}
+body .slide .priceDashRow.isOwn .priceDashBand{background:var(--kz-bar-own)}
+body .slide .priceDashRow.isOwn .priceDashPoint{background:var(--kz-chart-gold);border-color:#2b3441;box-shadow:0 0 0 2px #f3ca6966,0 0 10px #f3ca6933}
+body .slide .priceDashRow.isOwn{background:linear-gradient(130deg,#1d3740,#1b2635);border-color:#44c8d74a}
+body .slide .priceDashRow.isOwn:hover{background:linear-gradient(130deg,#254650,#233449);border-color:#44c8d788}
+body .slide .priceDashRow.isOwn .priceDashValue strong{color:var(--kz-chart-gold-pale)}
+body .slide .priceDashRow.isOwn .priceDashMeta span:first-child,body .slide .priceDashRow.isOwn .priceDashOpen{background:#24414d;color:var(--kz-chart-pale);border-color:#44c8d735}
+body .slide .priceDashLegend i{background:var(--kz-chart-teal)}
+body .slide .priceDashLegend span:nth-child(2) i{background:#a1cbd2}
+body .slide .priceTrack i,body .slide .priceTrack em{background:var(--kz-bar-quiet)}
+body .slide .priceOwn .priceTrack i,body .slide .priceOwn .priceTrack em{background:var(--kz-bar-own)}
+body .slide .summaryRangeTrack{background:repeating-linear-gradient(90deg,transparent 0,transparent calc(11.111% - 1px),#a1c2d01b calc(11.111% - 1px),#a1c2d01b 11.111%),var(--kz-chart-track)}
+body .slide .summaryRangeTrack>i{background:var(--kz-bar-quiet)}
+body .slide .summaryRange.local .summaryRangeTrack>i{background:var(--kz-bar)}
+body .slide .summaryRange.imported .summaryRangeTrack>i{background:var(--kz-bar-gold)}
+body .slide .summaryOwnMarker{background:var(--kz-chart-gold);box-shadow:0 0 0 2px #f3ca6933,0 0 12px #f3ca6933;border-color:var(--kz-chart-gold)}
+body .slide .summaryOwnMarker:before,body .slide .summaryOwnMarker:after{background:var(--kz-chart-gold);border-color:var(--kz-chart-gold)}
+body .slide .summaryPositionLegend{background:#213944;border-color:#44c8d744;color:var(--kz-chart-pale)}
+body .slide .summaryPositionLegend strong{color:var(--kz-chart-gold-pale)}
+body .slide .summaryPositionLegend:hover{background:#294550;border-color:#44c8d788}
+/* Market dynamics: distinguish growth and decline; maintain consistent legends. */
+body .slide .bar:not(.accent){background:var(--kz-bar-quiet)}
+body .slide .bar.accent,body .navfoot .bar.accent{background:linear-gradient(90deg,#2994a6,#8ce2e9 85%,#f3ca69)}
+body .slide .trendBars i{background:linear-gradient(180deg,var(--kz-chart-pale),var(--kz-chart-mid))!important}
+body .slide .trendBars .negative i,body .slide .trendBars>div:has(.negative) i{background:linear-gradient(180deg,#d28b85,#925b62)!important}
+body .slide .divergePos{background:var(--kz-bar)}
+body .slide .divergeNeg{background:linear-gradient(90deg,#925b62,#d28b85)}
+body .slide .divergeAxis{background:#b4c6d47a}
+body .slide .divergeLegend i{background:var(--kz-chart-negative)}
+body .slide .divergeLegend span:last-child i{background:var(--kz-chart-teal)}
+body .slide .ecColumnBar{background:linear-gradient(180deg,#7ec7d2,#376f83)}
+body .slide .ecColumnBar.latest{background:linear-gradient(180deg,#f3ca69 0%,#e0c47a 9%,#8ce2e9 10%,#2994a6 100%)}
+body .slide .ecColumnBar b{color:#c6eff4}
+body .slide .ecColumnBar.latest b{color:var(--kz-chart-gold-pale)}
+body .slide .leaderBar{background:var(--kz-bar)}
+body .slide .leaderBar.rank2{background:var(--kz-bar-gold)}
+body .slide .leaderBarRow{color:#dbe7f2}
+body .slide .mixSegment.marketplaces{background:var(--kz-bar)}
+body .slide .mixSegment.stores{background:var(--kz-bar-gold);border-left-color:#1a2938}
+body .slide .mixSwatch{background:var(--kz-chart-teal)}
+body .slide .mixRight .mixSwatch{background:var(--kz-chart-gold)}
+body .slide .donut{background:conic-gradient(var(--kz-chart-teal) var(--pct),var(--kz-chart-track) 0)}
+body .slide .ecomBlock .donut{background:conic-gradient(var(--kz-chart-gold) var(--pct),var(--kz-chart-track) 0)}
+body .slide .donut>div{background:#172536}
+/* Remaining analytical and progress indicators. Quadrant and status colors
+   remain distinct because they carry categorical meaning. */
+body .slide .seoMeasureTrack i{background:var(--kz-chart-track)}
+body .slide .seoMeasureTrack i.active{background:var(--kz-chart-teal)}
+body .slide .seoMeasureTrack i.active:last-child{background:var(--kz-chart-gold)}
+body .slide .strategicDetail .strategicScores i{background:linear-gradient(90deg,var(--kz-chart-teal) var(--score),var(--kz-chart-track) var(--score))}
+body .slide .strategicDetail .strategicScores>div:nth-child(2) i{background:linear-gradient(90deg,var(--kz-chart-gold) var(--score),var(--kz-chart-track) var(--score))}
+body .slide .strategicGanttRow>span.scheduled{background:#3a8190}
+body .slide .strategicGanttRow>span.first{background:var(--kz-chart-gold);color:#182231}
+body .slide .commercialSpark i{background:linear-gradient(180deg,var(--kz-chart-pale),var(--kz-chart-mid))}
+body .slide .commercialSpark>div:last-child i{background:linear-gradient(180deg,var(--kz-chart-gold-pale),#b58a43)}
+body .dot.active{background:var(--kz-chart-teal);box-shadow:0 0 8px #44c8d755}
+body .slide .journey:before{background:linear-gradient(90deg,#2c677a,var(--kz-chart-teal),#2c677a)}
+body .slide .journeyStep.active .journeyIcon{border-color:var(--kz-chart-teal);color:var(--kz-chart-pale)}
+
 </style></head>
-<body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.63 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.63</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
+<body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.64 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.64</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
 <script>
 const ademetiksLogoSvg="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 60\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"АДЕМЕТИКС\"><g class=\"natureViewEmblem\" transform=\"translate(4 2) scale(.43)\"><rect x=\"6\" y=\"8\" width=\"90\" height=\"93\" rx=\"4\" fill=\"#fffdf3\"/><path fill=\"#f8c400\" d=\"M6 10 Q6 8 9 8 H43 C54 10 63 24 66 36 C60 26 49 14 37 11 C29 10 22 13 22 20 C22 31 39 40 53 45 C63 49 71 52 77 56 Q79 56 79 53 C79 35 76 20 71 8 H93 Q96 8 96 11 V98 Q96 101 93 101 H59 C45 95 35 80 33 71 C39 84 54 97 66 98 C75 99 80 93 79 87 C77 75 62 68 44 62 C35 58 29 55 24 52 Q22 51 22 54 C22 75 25 89 30 101 H9 Q6 101 6 98Z\"/><rect x=\"6\" y=\"106\" width=\"90\" height=\"17\" rx=\"3\" fill=\"#f8c400\"/><text x=\"51\" y=\"118.4\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" textLength=\"81\" lengthAdjust=\"spacingAndGlyphs\">nature’s view</text></g><text x=\"55\" y=\"39\" fill=\"#196e60\" font-family=\"Georgia,Times New Roman,serif\" font-size=\"30\" textLength=\"207\" lengthAdjust=\"spacingAndGlyphs\">АДЕМЕТИКС</text></svg>";
