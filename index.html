@@ -605,7 +605,7 @@ a.presenceSignal:hover,a.presenceSignal:focus-visible{background:#086f50;box-sha
 @container(max-width:620px){.presenceVectorLogo .ademetiksLogo>svg{max-height:23px}}
 @container(max-width:740px){.productScienceSlide .scienceBrand>.ademetiksLogo{width:min(100%,280px)}.productScienceSlide .scienceBrand{margin-bottom:16px}}
 
-/* Navigation is a permanently dark green surface. */
+/* Brand wordmark on the legacy navigation surface; overridden by the pearl theme. */
 .sidebar #sidebarBrandLogo .ademetiksLogo{--brand-wordmark-ink:#fff;color:#fff}
 .sidebar #sidebarBrandLogo .ademetiksLogo svg text.ademetiksWordmarkInk{fill:#fff!important;stroke:none!important}
 .sidebar .unifiedSidebarBrand .brandIdentity small{color:#c6ddd4}
@@ -1091,8 +1091,129 @@ body .sourcepanel article{background:linear-gradient(140deg,#fff,#f8f9fcf5);bord
 body.motion-off *,body.motion-off *:before,body.motion-off *:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
 body.hidden-tab .ambientField *,body.hidden-tab .sidebarGlow:before,body.hidden-tab .sidebarGlow:after,body.hidden-tab .slide *,body.hidden-tab .slide *:before,body.hidden-tab .slide *:after{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){body *,body *:before,body *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* v2.45 — frosted glass surface system, fixed pearl navigation */
+/* One stable neutral navigation palette, deliberately independent of page themes. */
+body .sidebar{
+ --nav-ink:#344154;--nav-muted:#687488;--nav-accent:#69778f;--nav-line:#a6b0c42b;
+ --section-accent:#69778f;--section-soft:#f1f3f8;--section-tint:#d9dfea;--section-deep:#344154;
+ background:radial-gradient(ellipse at 0% 5%,#fdfdff 0%,transparent 55%),radial-gradient(ellipse at 100% 80%,#e0e1ed 0%,transparent 58%),linear-gradient(155deg,#f1f4fa,#e7ebf2 54%,#ecebf3);
+ color:var(--nav-ink);border-right:1px solid #fff9;box-shadow:8px 0 32px #3441540c;
+}
+body .sidebar .sidebarGlow{opacity:.55}
+body .sidebar .sidebarGlow:before{background:radial-gradient(ellipse at 42% 25%,#fff,transparent 55%);opacity:.7;animation-duration:43s}
+body .sidebar .sidebarGlow:after{background:radial-gradient(ellipse at 60% 80%,#b4bad8,transparent 55%);opacity:.25;animation-duration:51s}
+body .sidebar .brand{border-bottom:1px solid var(--nav-line);padding-bottom:20px;margin-bottom:15px}
+body .sidebar #sidebarBrandLogo .ademetiksLogo{--brand-wordmark-ink:#165849;color:#165849}
+body .sidebar #sidebarBrandLogo .ademetiksLogo svg text.ademetiksWordmarkInk{fill:#165849!important}
+body .sidebar .brandIdentity small,body .sidebar .sidefoot{color:var(--nav-muted)!important}
+body .sidebar .sidefoot{border-top-color:var(--nav-line)}
+body .sidebar .parent,body .sidebar .navitem,body .sidebar .navLeaf,body .sidebar .branchToggle{--section-accent:#69778f!important;--section-soft:#f1f3f8!important;--section-tint:#d9dfea!important;--section-deep:#344154!important;--accent:#69778f;color:var(--nav-ink)!important}
+body .sidebar .navitem svg,body .sidebar .parent svg,body .sidebar .navitem[data-slide-id] svg,body .sidebar .parent[data-group] svg{color:#718096!important}
+body .sidebar .navLeaf{color:#5d687d!important;opacity:1;padding-top:8px;padding-bottom:8px}
+body .sidebar .parent.active,body .sidebar .navitem[data-slide-id].active,body .sidebar .navitem[data-slide-id].branchActive,body .sidebar .navLeaf[data-slide-id].active,body .sidebar .parent[data-group].active{
+ background:linear-gradient(140deg,#ffffffda,#ffffff57)!important;color:#344154!important;
+ box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #ffffffbe,0 5px 13px #3441540c;opacity:1;border-radius:10px
+}
+body .sidebar .navLeaf[data-slide-id].active{font-weight:750;box-shadow:inset 3px 0 #8e9bb3,inset 0 1px 0 #fff,0 4px 12px #3441540c}
+body .sidebar .navitem[data-slide-id]:hover,body .sidebar .navLeaf[data-slide-id]:hover,body .sidebar .parent[data-group]:hover,body .sidebar .parent:hover,body .sidebar .navitem[data-toggle]:hover,body .sidebar .branchToggle:hover{background:#ffffff80!important;color:#344154!important}
+body .sidebar .navgroup+.navgroup{padding-top:7px;border-top:1px solid var(--nav-line)}
+/* Surface hierarchy: open canvas, a single glass shell, low relief inner controls. */
+body{
+ --glass-face:linear-gradient(145deg,#ffffff88 0%,#ffffff38 52%,color-mix(in srgb,var(--section-tint) 18%,transparent) 100%);
+ --glass-strong:linear-gradient(140deg,#ffffffb8,#ffffff65 55%,color-mix(in srgb,var(--section-tint) 24%,transparent));
+ --glass-inner:linear-gradient(135deg,#ffffff50,color-mix(in srgb,var(--section-soft) 46%,transparent));
+ --glass-edge:#ffffffce;--glass-seam:color-mix(in srgb,var(--section-deep) 10%,transparent);
+ --glass-shadow:0 12px 30px color-mix(in srgb,var(--section-deep) 9%,transparent),inset 0 1px 0 #ffffffdf,inset 0 -1px 0 color-mix(in srgb,var(--section-tint) 25%,transparent);
+ --glass-inner-shadow:inset 0 1px 0 #ffffff9e,0 2px 6px color-mix(in srgb,var(--section-deep) 4%,transparent);
+ --paper:#ffffff80;--line:var(--glass-seam)
+}
+body .shell{background:linear-gradient(145deg,#f7f8fb,var(--section-soft))}
+body .ambientField{background:linear-gradient(125deg,#f8f9fc45,var(--section-soft))}
+body .ambientField i:nth-child(1){opacity:.94}
+body .ambientField i:nth-child(2){opacity:.9}
+body .ambientField i:nth-child(3){opacity:.72}
+body .stage{background:transparent!important}
+body .top,body .navfoot{
+ background:linear-gradient(120deg,#ffffff9c,#ffffff42 60%,color-mix(in srgb,var(--section-soft) 60%,transparent));
+ border-color:#ffffffb8;box-shadow:0 4px 18px color-mix(in srgb,var(--section-deep) 6%,transparent),inset 0 1px 0 #ffffffd9;
+ backdrop-filter:blur(19px) saturate(135%);-webkit-backdrop-filter:blur(19px) saturate(135%)
+}
+body .top .tag,body .iconbtn,body .navfoot .arrow:not(.primary){background:var(--glass-inner);border-color:#ffffffc4;box-shadow:var(--glass-inner-shadow)}
+/* Major analytical modules and cards: reset the old background, not only its image. */
+body .slide :is(.tile:not(.dark):not(.swotPanel),.journeyDetail,.priorityDetail,.packCard,.comparePack,.pricePremium,.channelTier,.ecoNode,.referencePremium,.responsePhoto,.categoryProductsArea,.categoryStrategy,.duelCard,.rxDynamics,.leaderCard,.leaderCompare,.competitionPicker,.productAdvantage,.priceDashRow:not(.isOwn),.summaryPosition,.presenceMatrix,.ownFunction,.promoAuditCard,.promoFlow,.promoMini,.activityCard,.seoOffer,.seoValue:not(.seoValue0),.seoOfferIndex,.seoDemandCard){
+ background:var(--glass-face);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow)
+}
+body .slide :is(.tile:not(.dark):not(.swotPanel),.categoryProductsArea,.categoryStrategy,.journeyDetail,.priorityDetail,.leaderCard,.summaryPosition,.presenceMatrix,.promoAuditCard,.promoFlow,.seoOffer,.seoDemand,.seoCommercialHero,.seoCommercialClose){border-radius:22px}
+body .slide :is(.categoryProductsArea,.categoryStrategy,.journeyDetail,.priorityDetail,.summaryPosition,.presenceMatrix,.promoFlow,.seoOffer,.seoCommercialHero,.seoDemand,.seoCommercialClose,.tablewrap,.formulaLab .formulaLabTable){
+ backdrop-filter:blur(14px) saturate(122%);-webkit-backdrop-filter:blur(14px) saturate(122%)
+}
+body .slide :is(.grid,.formulagrid,.marketMetrics,.scienceDetails,.channelGrid,.duelGrid,.seoBusinessGrid,.seoDemandGrid,.seoOfferIndexGrid,.priceDashboard,.priceContextGroups,.priceDashRows,.summaryRangeStack,.promoCreativeGrid,.activityGrid,.journeyCards,.seoOfferMain,.seoOfferBottom,.seoScopeGrid,.seoRepNodes){background:none;box-shadow:none}
+body .slide :is(.categoryProductsArea,.categoryStrategy,.seoOffer,.promoFlow,.summaryPosition,.duelCard,.leaderCard,.journeyDetail,.tile:not(.dark)) :is(.tile:not(.dark):not(.swotPanel),.promoMini,.detailRow,.duelInfo,.duelProduct,.productAdvantage,.summaryPositionInsights article,.promoFlowNode,.competitorChoice){background:var(--glass-inner);border:1px solid #ffffff95;box-shadow:var(--glass-inner-shadow);border-radius:13px}
+body .slide :is(.categoryProductsArea,.categoryStrategy,.seoOffer,.promoFlow,.summaryPosition,.duelCard,.leaderCard,.journeyDetail) :is(.grid,.detailRows,.productCardFacts,.seoOfferBenefits){background:transparent;box-shadow:none}
+body .slide .priceContextGroup{background:transparent;border:0;box-shadow:none}
+body .slide .competitionPicker .competitorPill{background:transparent;box-shadow:none;border-color:transparent}
+body .slide .competitionPicker .competitorPill:hover{background:#ffffff60}
+body .slide .competitionPicker .competitorPill.active,body .slide .competitionPicker .competitorPill[aria-selected="true"]{background:linear-gradient(145deg,#ffffff9c,var(--section-soft));border-color:#ffffffbb;box-shadow:var(--glass-inner-shadow)}
+body .slide .priceDashRow.isOwn{background:linear-gradient(120deg,#e1f4e7a6,#ffffff6b);border-color:#a6cfb2a1;box-shadow:var(--glass-shadow)}
+body .slide .priorityChips button{background:var(--glass-inner);border-color:#ffffffa8;box-shadow:none}
+body .slide .journeyIcon{background:var(--glass-strong);border-color:#ffffffcc;box-shadow:var(--glass-inner-shadow)}
+body .slide .heroLink{background:linear-gradient(135deg,#ffffffe6,#ffffffa6);border:1px solid #ffffffb8;box-shadow:var(--glass-inner-shadow)}
+/* Tables are one continuous frosted surface, without opaque white strips. */
+body .slide .tablewrap,body .slide .formulaLab .formulaLabTable{background:var(--glass-strong);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow);border-radius:19px}
+body .slide .tablewrap table{background:transparent}
+body .slide .tablewrap :is(th,td){border-bottom-color:var(--glass-seam)}
+body .slide .tablewrap th{background:color-mix(in srgb,var(--section-tint) 27%,#ffffff67)}
+body .slide .tablewrap td:not(.hl){background:transparent}
+body .slide .tablewrap td.hl{background:color-mix(in srgb,var(--section-tint) 28%,transparent);color:var(--section-deep)}
+body .slide .tablewrap tbody tr:hover td:not(.hl){background:#ffffff44}
+body .slide .formulaMatrix :is(th,td){background:#ffffff4d;border-bottom-color:var(--glass-seam)}
+body .slide .formulaMatrix thead th{background:var(--glass-inner)}
+body .slide .formulaMatrix th:first-child{background:transparent;box-shadow:none}
+body .slide .formulaMatrix .matrixOwn{background:#d9f0e2a8;border-left-color:#b4d7bca6;border-right-color:#b4d7bca6}
+body .slide .formulaMatrix thead .matrixOwn{background:linear-gradient(180deg,#c9e8d8ba,#e6f4ea8c)}
+body .slide .presenceHeader,body .slide .presenceRow{border-bottom-color:var(--glass-seam)}
+body .slide .presenceRow:hover{background:#ffffff44}
+body .slide .presenceCell.ownPresence{background:#d9f1e0a0}
+body .slide .presenceTooltip{background:linear-gradient(135deg,#ffffffee,#f5f7fbf2);border-color:#fff;box-shadow:0 14px 35px #273a5826;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+/* SEO: remove the opaque sheet behind each mockup and align nested glass edges. */
+body .slide .seoCommercialHero,body .slide .seoDemand,body .slide .seoCommercialClose{background:radial-gradient(ellipse at 96% 12%,#c9b9f060,transparent 60%),var(--glass-face);border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow)}
+body .slide .seoOffer{background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--svc) 10%,transparent),transparent 55%),var(--glass-face);border:1px solid var(--glass-edge);overflow:visible}
+body .slide .seoOfferMain,body .slide .seoOfferReverse .seoOfferMain{align-items:center}
+body .slide .seoOfferVisual,body .slide .seoOfferReverse .seoOfferVisual{border:1px solid #ffffff85;border-radius:17px;box-shadow:0 14px 27px color-mix(in srgb,var(--svc-deep) 18%,transparent),inset 0 1px 0 #ffffff65}
+body .slide .seoOffer .seoMockupLink{background:transparent;border:1px solid #ffffff8c;box-shadow:0 14px 34px #18143335,0 0 0 3px #ffffff20;overflow:hidden}
+body .slide .seoOffer .seoMockupLink img{display:block;border-radius:inherit}
+body .slide .seoOfferBenefits{border:0;gap:8px}
+body .slide .seoOfferBenefits>div{background:linear-gradient(125deg,color-mix(in srgb,var(--svc-soft) 62%,transparent),#ffffff24);border:1px solid #ffffff66;box-shadow:none;border-radius:9px}
+body .slide .seoDeliver{border:0;border-left:3px solid var(--svc);background:linear-gradient(100deg,color-mix(in srgb,var(--svc-soft) 80%,transparent),#ffffff25);border-radius:0 11px 11px 0;box-shadow:inset 0 1px 0 #ffffff80}
+body .slide .seoScope{background:#ffffff25;border:1px solid #ffffffa6;border-radius:12px;box-shadow:none}
+body .slide .seoScope summary:hover{background:#ffffff4d;border-radius:11px}
+body .slide .seoScopeGrid>div{background:none;box-shadow:none;border:0;border-top:1px solid var(--glass-seam)}
+body .slide .seoDemandCard,body .slide .seoDemandCard+.seoDemandCard{border:1px solid #ffffffc4!important;border-radius:15px;background:linear-gradient(145deg,#ffffff9e,color-mix(in srgb,var(--intent-soft) 45%,transparent));box-shadow:var(--glass-inner-shadow)}
+body .slide .seoDemandQuery,body .slide .seoDemandDest{background:color-mix(in srgb,var(--intent-soft) 72%,transparent);border:1px solid #ffffff66}
+body .slide .seoOfferIndex,body .slide .seoOfferIndex+.seoOfferIndex{background:linear-gradient(145deg,#ffffff92,color-mix(in srgb,var(--svc-soft) 50%,transparent));border:1px solid #ffffffc9}
+body .slide .seoValue:not(.seoValue0){border:1px solid #ffffffc4!important;background:var(--glass-face)}
+body .slide .seoValue:nth-child(2){background:linear-gradient(145deg,#ffffff87,#deedff74)}
+body .slide .seoValue:nth-child(3){background:linear-gradient(145deg,#ffffff87,#f5dce878)}
+body .slide .seoValue:nth-child(4){background:linear-gradient(145deg,#ffffff87,#f8e1c978)}
+body .slide .seoValue0{border:1px solid #ffffff6e!important}
+body .slide .seoGraphicHero>span,body .slide .seoCommercialHero .seoTags span{background:#ffffff4a;border-color:#ffffffa1;box-shadow:var(--glass-inner-shadow)}
+body .slide .seoRepArt{background:linear-gradient(145deg,#ffffffc9,#f7e9f4b8);border:1px solid #ffffffd9;box-shadow:0 14px 35px #47203b37;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+body .slide .seoRepNodes>div{background:#ffffff52;border:1px solid #ffffffb0;box-shadow:none}
+body .slide .seoMeasureGrid>div,body .slide .seoMeasureGrid>div:last-child{background:linear-gradient(145deg,#ffffff20,#ffffff08);box-shadow:inset 0 1px 0 #ffffff35;border:1px solid #ffffff3d!important}
+body .slide .seoMeasureGrid>div:last-child{background:linear-gradient(145deg,#b4a2ff40,#ffffff0b)}
+/* Actual screen mockups and packshots retain their intrinsic neutral content. */
+body .slide :is(.browsermock,.promoPost,.promoProfile,.promoSearch,.promoRetailBrowser,.seoCommercialWindow,.seoFallbackUI){background:#fbfcfe;border:1px solid #ffffffcb;box-shadow:0 14px 30px #17233c25,inset 0 1px 0 #fff}
+body .slide :is(.packPhoto,.heroPack,.categoryBrandPack,.presenceChannelLogo){background:#ffffffb8;border-color:#ffffffa8}
+body .slide :is(.deviceNav,.deviceSections){background:#f9fbfd}
+body .sourcepanel{background:#27344e48;backdrop-filter:blur(13px) saturate(115%);-webkit-backdrop-filter:blur(13px) saturate(115%)}
+body .sourcepanel article,body .sourcepanel.productMode article{background:linear-gradient(145deg,#ffffffed,#f2f4faf0);border:1px solid #fff;box-shadow:0 24px 70px #24324938,inset 0 1px 0 #fff;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:24px}
+body .sourcepanel .productCardPriceVariant{background:linear-gradient(145deg,#ffffffb0,#ffffff40);border:1px solid #ffffffd0;box-shadow:var(--glass-inner-shadow)}
+body .sourcepanel .productCardModal.isOwn .productCardPriceVariant{background:linear-gradient(145deg,#e6f5ea,#ffffff60);border-color:#c8e4d0}
+@media(max-width:720px){body .sidebar{box-shadow:10px 0 40px #27344e30}body .slide :is(.categoryProductsArea,.categoryStrategy,.journeyDetail,.priorityDetail,.summaryPosition,.presenceMatrix,.promoFlow,.seoOffer,.seoCommercialHero,.seoDemand,.seoCommercialClose,.tablewrap,.formulaLab .formulaLabTable){backdrop-filter:none;-webkit-backdrop-filter:none}body .slide :is(.seoOffer,.seoCommercialHero,.seoDemand,.seoCommercialClose,.categoryProductsArea,.categoryStrategy,.summaryPosition,.presenceMatrix,.promoFlow){border-radius:17px}}
+@media(prefers-reduced-transparency:reduce){body{--glass-face:linear-gradient(145deg,#fdfdff,#f1f3f8);--glass-strong:linear-gradient(140deg,#fff,#f0f3f8);--glass-inner:linear-gradient(135deg,#f8f9fc,#eef1f7)}}
 </style></head>
-<body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.44 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.44</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
+<body><div class="app"><aside class="sidebar" id="sidebar"><div class="sidebarGlow" aria-hidden="true"></div><div class="brand unifiedSidebarBrand"><div class="brandIdentity"><div id="sidebarBrandLogo"></div><small>КАЗАХСТАН · СТРАТЕГИЯ</small></div></div><div id="nav"></div><div class="sidefoot">Рабочая презентация<br>Версия 2.45 · декабрь 2026</div></aside><div class="overlay" id="overlay"></div><main class="shell"><div class="ambientField" aria-hidden="true"><i></i><i></i><i></i></div><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="iconbtn hamb" id="menu" aria-label="Открыть меню">☰</button><div class="crumb" id="crumb"></div></div><div class="topright"><span class="tag" title="Индивидуальные стратегии и полная структура меню">KZ / 2026 · v2.45</span><button class="iconbtn motionToggle" id="motionToggle" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg></button><button class="iconbtn" id="full" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button></div></header><div class="stage" id="stage" tabindex="-1"><section class="slide" id="slide" aria-live="polite"></section></div><footer class="navfoot"><div class="progress"><span id="count"></span><div class="track"><div class="bar accent" id="progress"></div></div></div><div class="dots" id="dots"></div><div class="navbuttons"><button class="arrow" id="prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="backlabel">Назад</span></button><button class="arrow primary" id="next">Следующий<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></footer></main></div>
 <div class="sourcepanel" id="sourcepanel" role="dialog" aria-modal="true" aria-labelledby="sourceheading"><article><button class="iconbtn" id="closeSources" style="float:right" aria-label="Закрыть">×</button><h2 id="sourceheading">Источники</h2><div id="sourcebody"></div></article></div>
 <script>
 const ademetiksLogoSvg="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 60\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"АДЕМЕТИКС\"><g class=\"natureViewEmblem\" transform=\"translate(4 2) scale(.43)\"><rect x=\"6\" y=\"8\" width=\"90\" height=\"93\" rx=\"4\" fill=\"#fffdf3\"/><path fill=\"#f8c400\" d=\"M6 10 Q6 8 9 8 H43 C54 10 63 24 66 36 C60 26 49 14 37 11 C29 10 22 13 22 20 C22 31 39 40 53 45 C63 49 71 52 77 56 Q79 56 79 53 C79 35 76 20 71 8 H93 Q96 8 96 11 V98 Q96 101 93 101 H59 C45 95 35 80 33 71 C39 84 54 97 66 98 C75 99 80 93 79 87 C77 75 62 68 44 62 C35 58 29 55 24 52 Q22 51 22 54 C22 75 25 89 30 101 H9 Q6 101 6 98Z\"/><rect x=\"6\" y=\"106\" width=\"90\" height=\"17\" rx=\"3\" fill=\"#f8c400\"/><text x=\"51\" y=\"118.4\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" textLength=\"81\" lengthAdjust=\"spacingAndGlyphs\">nature’s view</text></g><text x=\"55\" y=\"39\" fill=\"#196e60\" font-family=\"Georgia,Times New Roman,serif\" font-size=\"30\" textLength=\"207\" lengthAdjust=\"spacingAndGlyphs\">АДЕМЕТИКС</text></svg>";
@@ -1601,5 +1722,5 @@ $("full").onclick=async()=>{try{if(document.fullscreenElement)await document.exi
 $("slide").onclick=e=>{const help=e.target.closest("[data-channel-help]");if(help){const opened=help.getAttribute("aria-expanded")==="true";document.querySelectorAll("[data-channel-help]").forEach(b=>b.setAttribute("aria-expanded","false"));help.setAttribute("aria-expanded",String(!opened));return;}document.querySelectorAll("[data-channel-help][aria-expanded=true]").forEach(b=>b.setAttribute("aria-expanded","false"));const competitor=e.target.closest("[data-competitor-choice]");if(competitor){if(competitor.dataset.competitorChoice!==selectedCompetitor)renderCompetitor(competitor.dataset.competitorChoice);return;}const tab=e.target.closest("[data-category-tab]");if(tab){go(slides.findIndex(s=>s.id===competitionSlideIds[Number(tab.dataset.categoryTab)]));return;}const direct=e.target.closest("[data-jump-id]");if(direct){go(slides.findIndex(s=>s.id===direct.dataset.jumpId));return;}const j=e.target.closest("[data-journey]"),t=e.target.closest("[data-priority]"),jump=e.target.closest("[data-jump]");if(j){journeyRender(Number(j.dataset.journey));return;}if(t){priorityRender(Number(t.dataset.priority));return;}if(jump){go(slides.findIndex(s=>s.g===jump.dataset.jump));return;}const p=e.target.closest("[data-product]");if(p){showProduct(p.dataset.product);return;}if(e.target.closest("[data-sources]")){$("sourcepanel").classList.remove("productMode");$("sourceheading").textContent="Источники";$("sourcebody").innerHTML=slideSources(slides[current]);$("sourcepanel").classList.add("open");$("closeSources").focus();}};
 $("closeSources").onclick=()=>$("sourcepanel").classList.remove("open");$("sourcepanel").onclick=e=>{if(e.target===$("sourcepanel"))$("sourcepanel").classList.remove("open");};
 document.addEventListener("keydown",e=>{const tab=e.target.closest?.("[data-competitor-choice]");if(tab&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&["ArrowLeft","ArrowRight","Home","End"].includes(e.key)){const items=categoryProducts(selectedCategory),index=items.findIndex(p=>p.id===tab.dataset.competitorChoice);const next=e.key==="Home"?0:e.key==="End"?items.length-1:(index+(e.key==="ArrowRight"?1:-1)+items.length)%items.length;e.preventDefault();renderCompetitor(items[next].id);document.getElementById("competitor-tab-"+items[next].id)?.focus();return;}if(e.key==="Escape"){$("sourcepanel").classList.remove("open");menuClose();return;}if($("sourcepanel").classList.contains("open")||e.target.matches("input,textarea,select")||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==="ArrowRight"||e.key==="PageDown"){e.preventDefault();go(current+1);}if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();go(current-1);}if(e.key==="Home"){e.preventDefault();go(0);}if(e.key==="End"){e.preventDefault();go(slides.length-1);}});
-let start=null;$("stage").addEventListener("touchstart",e=>{if(e.touches.length===1&&!e.target.closest(".tablewrap"))start=[e.touches[0].clientX,e.touches[0].clientY];},{passive:true});$("stage").addEventListener("touchend",e=>{if(!start)return;const x=e.changedTouches[0].clientX-start[0],y=e.changedTouches[0].clientY-start[1];start=null;if(Math.abs(x)>75&&Math.abs(x)>Math.abs(y)*1.6)go(current+(x<0?1:-1));},{passive:true});window.addEventListener("hashchange",fromHash);document.addEventListener("visibilitychange",()=>document.body.classList.toggle("hidden-tab",document.hidden));$("sidebarBrandLogo").innerHTML=ademetiksLogo("dark","sidebar");fromHash();
+let start=null;$("stage").addEventListener("touchstart",e=>{if(e.touches.length===1&&!e.target.closest(".tablewrap"))start=[e.touches[0].clientX,e.touches[0].clientY];},{passive:true});$("stage").addEventListener("touchend",e=>{if(!start)return;const x=e.changedTouches[0].clientX-start[0],y=e.changedTouches[0].clientY-start[1];start=null;if(Math.abs(x)>75&&Math.abs(x)>Math.abs(y)*1.6)go(current+(x<0?1:-1));},{passive:true});window.addEventListener("hashchange",fromHash);document.addEventListener("visibilitychange",()=>document.body.classList.toggle("hidden-tab",document.hidden));$("sidebarBrandLogo").innerHTML=ademetiksLogo("light","sidebar");fromHash();
 </script></body></html>
